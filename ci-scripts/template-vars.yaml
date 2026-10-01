@@ -985,3 +985,14 @@ singleImages:
       - src/ubuntu/install/terraform/**
       - src/ubuntu/install/cloud_sdk/**
       - src/ubuntu/install/cleanup/**
+  - name: macchiato-windows-11
+    runset: set-b
+    singleapp: false
+    base: macchiato-core-windows-11
+    dockerfile: dockerfile-macchiato-windows-11
+    changeFiles:
+      - dockerfile-macchiato-windows-11
+      - src/ubuntu/install/misc/**
+      - src/ubuntu/install/tools/**
+      - src/ubuntu/install/firefox/**
+      - src/ubuntu/install/cleanup/**

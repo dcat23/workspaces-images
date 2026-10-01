@@ -100,3 +100,13 @@ services:
             - "6902:6901"
         environment:
             VNC_PW: password
+    windows-11:
+        build:
+            context: .
+            dockerfile: dockerfile-macchiato-windows-11
+        image: macchiato23/kasm-macchiato-windows-11:develop
+        shm_size: 512m
+        ports:
+            - "6902:6901"
+        environment:
+            VNC_PW: password
